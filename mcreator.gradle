@@ -1,0 +1,42 @@
+repositories {
+        maven {
+            url = "https://www.cursemaven.com"
+            content {
+                includeGroup "curse.maven"
+            }
+        }
+    }
+    
+    dependencies {
+        compileOnly ("curse.maven:photon-871522:7658228")
+        runtimeOnly ("curse.maven:photon-871522:7658228")
+    }
+
+    dependencies {
+        compileOnly ("curse.maven:ldlib-626676:7799504")
+        runtimeOnly ("curse.maven:ldlib-626676:7799504")
+    }
+
+
+repositories {
+    maven {
+    	url = "https://jitpack.io"
+    }
+}
+
+dependencies {
+	implementation 'com.github.Virtuoel:Pehkui:3.8.3-1.21-neoforge'
+}
+
+
+repositories {
+  maven {
+      url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+  }
+}
+
+dependencies {
+  implementation 'software.bernie.geckolib:geckolib-neoforge-1.21.1:4.7.6'
+}
+
+
