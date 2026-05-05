@@ -1,0 +1,745 @@
+{
+  "_fv": 79,
+  "_type": "overlay",
+  "definition": {
+    "priority": "HIGH",
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_rmana",
+          "text": {
+            "fixedValue": "",
+            "name": "MinMana"
+          },
+          "color": {
+            "value": -16711681,
+            "falpha": 0.0
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": 41,
+          "y": 158,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_in_dstat",
+          "text": {
+            "fixedValue": "",
+            "name": "INDstat"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": 26,
+          "y": 196,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_battle_power",
+          "text": {
+            "fixedValue": "",
+            "name": "BattlePower"
+          },
+          "color": {
+            "value": -16776961,
+            "falpha": 0.0
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": 30,
+          "y": 206,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_cd",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteCD"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "BarCD"
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 1,
+          "y": 48,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_cd_2",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteCD2"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "BarCD2"
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 1,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_cd_3",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteCD3"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "BarCD3"
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 1,
+          "y": 66,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_white_cd_4",
+          "text": {
+            "fixedValue": "",
+            "name": "WhiteCD4"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "BarCD4"
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 1,
+          "y": 75,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_cd_5",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteCD5"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "BarCD5"
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 1,
+          "y": 84,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_inceathe",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteInceathe"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "SkillUp1"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 214,
+          "y": 188,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_writeinceathe_2",
+          "text": {
+            "fixedValue": "",
+            "name": "Writeinceathe2"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "Writeinceath2"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 213,
+          "y": 188,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_writeinceathe_3",
+          "text": {
+            "fixedValue": "",
+            "name": "Writeinceathe3"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "Writeinceath3"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 213,
+          "y": 188,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_writeinceathe_4",
+          "text": {
+            "fixedValue": "",
+            "name": "Writeinceathe4"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "Writeinceath4"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 213,
+          "y": 188,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_writeinceathe_5",
+          "text": {
+            "fixedValue": "",
+            "name": "Writeinceathe5"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "Writeinceath5"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 213,
+          "y": 188,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "fullhud2.png",
+          "use1Xscale": true,
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": 9,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "manastartt.png",
+          "use1Xscale": true,
+          "displayCondition": {
+            "name": "ManaBar1"
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": 9,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "manawieght.png",
+          "use1Xscale": true,
+          "displayCondition": {
+            "name": "ManaBar2"
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": -46,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "manawieght.png",
+          "use1Xscale": true,
+          "displayCondition": {
+            "name": "ManaBar3"
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": -28,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "manawieght.png",
+          "use1Xscale": true,
+          "displayCondition": {
+            "name": "ManaBar4"
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": -10,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "manawieght.png",
+          "use1Xscale": true,
+          "displayCondition": {
+            "name": "ManaBar5"
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": 8,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "levelbarweight.png",
+          "use1Xscale": true,
+          "displayCondition": {
+            "name": "LevelBar5"
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": 9,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "levelstart.png",
+          "use1Xscale": true,
+          "displayCondition": {
+            "name": "LevelBar1"
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": 9,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "levelbarweight.png",
+          "use1Xscale": true,
+          "displayCondition": {
+            "name": "LevelBar2"
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": -39,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "levelbarweight.png",
+          "use1Xscale": true,
+          "displayCondition": {
+            "name": "LevelBar4"
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": -7,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "levelbarweight.png",
+          "use1Xscale": true,
+          "displayCondition": {
+            "name": "LevelBar3"
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": -23,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_show_exp",
+          "text": {
+            "fixedValue": "",
+            "name": "ShowEXP"
+          },
+          "color": {
+            "value": -103,
+            "falpha": 0.0
+          },
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": 34,
+          "y": 183,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_cd_6",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteCD6"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "BarCD6"
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 1,
+          "y": 93,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_cd_7",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteCD7"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "BarCD7"
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 1,
+          "y": 102,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_cd_8",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteCD8"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "BarCD8"
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 1,
+          "y": 111,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_cd_9",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteCD9"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "BarCD9"
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 1,
+          "y": 120,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_cd_10",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteCD10"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "BarCD10"
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 1,
+          "y": 129,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_ind_current",
+          "text": {
+            "fixedValue": "",
+            "name": "INDCurrent"
+          },
+          "color": {
+            "value": -16711681,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "Uslovia"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 197,
+          "y": 189,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_ind_manaburst",
+          "text": {
+            "fixedValue": "",
+            "name": "INDManaburst"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "Uslovia"
+          },
+          "anchorPoint": "CENTER_LEFT",
+          "x": 0,
+          "y": 138,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_inceathe_6",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteInceathe6"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "WriteInceath6"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 213,
+          "y": 188,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_inceathe_7",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteInceathe7"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "WriteInceath7"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 213,
+          "y": 188,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_inceathe_8",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteInceathe8"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "WriteInceath8"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 213,
+          "y": 188,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_inceathe_9",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteInceathe9"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "WriteInceath9"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 213,
+          "y": 188,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_write_inceath_10",
+          "text": {
+            "fixedValue": "",
+            "name": "WriteInceath10"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "WriteInceathe10"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 213,
+          "y": 188,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_in_ddemoncontrol",
+          "text": {
+            "fixedValue": "",
+            "name": "INDdemoncontrol"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "UsloviaMark"
+          },
+          "anchorPoint": "CENTER_LEFT",
+          "x": 0,
+          "y": 147,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_in_ddemon_power",
+          "text": {
+            "fixedValue": "",
+            "name": "INDdemonPower"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "UsloviaMark"
+          },
+          "anchorPoint": "CENTER_LEFT",
+          "x": 0,
+          "y": 156,
+          "locked": false
+        }
+      }
+    ],
+    "baseTexture": "",
+    "overlayTarget": "Ingame",
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

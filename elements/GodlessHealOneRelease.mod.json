@@ -1,0 +1,8 @@
+{
+  "_fv": 79,
+  "_type": "procedure",
+  "definition": {
+    "procedurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"event_trigger\" deletable=\"false\" x=\"40\" y=\"40\"><field name=\"trigger\">no_ext_trigger</field><next><block type=\"entity_nbt_logic_set\"><value name=\"tagName\"><block type=\"text\"><field name=\"TEXT\">Heal</field></block></value><value name=\"entity\"><block type=\"entity_from_deps\"></block></value><value name=\"tagValue\"><block type=\"logic_boolean\"><field name=\"BOOL\">FALSE</field></block></value><next><block type=\"java_code\"><field name=\"CODE\">if (entity instanceof Player player) {&amp;#10;\tvar vars = player.getData(SinsModVariables.PLAYER_VARIABLES);&amp;#10;\tSkill.SkillCooldownData.setCooldown(vars, \"godless_heal_1\", 260);&amp;#10;\tvars.markSyncDirty();&amp;#10;}</field></block></next></block></next></block></xml>",
+    "skipDependencyNullCheck": false
+  }
+}

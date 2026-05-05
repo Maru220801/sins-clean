@@ -1,0 +1,18 @@
+{
+  "_fv": 79,
+  "_type": "attribute",
+  "definition": {
+    "name": "arm_health",
+    "minValue": 0.0,
+    "maxValue": 100000.0,
+    "defaultValue": 20.0,
+    "sentiment": "POSITIVE",
+    "addToAllEntities": false,
+    "addToPlayers": true,
+    "entities": [
+      {
+        "value": "EntityGiantZombie"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+"blend": {
+"func": "add",
+"srcrgb": "srcalpha",
+"dstrgb": "one",
+"srcalpha": "one",
+"dstalpha": "one_minus_src_alpha"
+},
+"vertex": "photon:shaderupdown",
+"fragment": "photon:shaderupdown",
+"attributes": ["Position", "Color", "UV0", "UV1"],
+"samplers": [
+{ "name": "Sampler2" }
+],
+"uniforms": [
+{ "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1] },
+{ "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1] },
+{ "name": "FogStart", "type": "float", "count": 1, "values": [0] },
+{ "name": "FogEnd", "type": "float", "count": 1, "values": [1] },
+{ "name": "FogColor", "type": "float", "count": 4, "values": [0,0,0,0] },
+{ "name": "FogShape", "type": "int", "count": 1, "values": [0] },
+{ "name": "ColorModulator","type":"float", "count": 4, "values": [1,1,1,1] },
+{ "name": "GameTime", "type": "float", "count": 1, "values": [0] },
+
+{ "name": "Axis",        "type": "float", "count": 3, "values": [0,1,0] },
+{ "name": "ModelCenter", "type": "float", "count": 3, "values": [0,0,0] },
+{ "name": "Scale",       "type": "float", "count": 1, "values": [1] },
+{ "name": "FlowDir",     "type": "float", "count": 1, "values": [-1] },
+
+{ "name": "StripeFreq",  "type": "float", "count": 1, "values": [8] },
+{ "name": "Width",       "type": "float", "count": 1, "values": [0.25] },
+{ "name": "EdgeSoft",    "type": "float", "count": 1, "values": [0.08] },
+
+{ "name": "WarpAmp",     "type": "float", "count": 1, "values": [0.2] },
+{ "name": "WarpScale",   "type": "float", "count": 1, "values": [3] },
+{ "name": "WarpSpeed",   "type": "float", "count": 1, "values": [0.6] },
+
+{ "name": "FlowSpeed",   "type": "float", "count": 1, "values": [0.9] },
+{ "name": "FlickerAmp",  "type": "float", "count": 1, "values": [0.3] },
+{ "name": "FlickerSpeed","type": "float", "count": 1, "values": [1.7] },
+
+{ "name": "StreakColor", "type": "float", "count": 3, "values": [1.0,0.2,0.6] },
+{ "name": "HDR",         "type": "float", "count": 1, "values": [6] },
+{ "name": "alphaMultiplier", "type": "float", "count": 1, "values": [1] },
+
+{ "name": "VertexTint",  "type": "float", "count": 1, "values": [0] },
+{ "name": "DebugSolid",  "type": "float", "count": 1, "values": [0] }
+]
+}

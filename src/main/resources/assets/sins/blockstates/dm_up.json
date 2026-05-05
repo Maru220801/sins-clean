@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "sins:custom/dm_up_particle"
+    }
+  }
+}

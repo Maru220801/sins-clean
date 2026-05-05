@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "sins:deleted_mod_element_helmet"
+    },
+    "title": {
+      "translate": "advancements.ad_chestifol.title"
+    },
+    "description": {
+      "translate": "advancements.ad_chestifol.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ad_chestifol_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "sins:sins_start"
+}

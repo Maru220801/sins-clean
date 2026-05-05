@@ -1,0 +1,36 @@
+{
+"blend": {
+"func": "add",
+"srcrgb": "srcalpha",
+"dstrgb": "one_minus_src_alpha",
+"srcalpha": "one",
+"dstalpha": "one_minus_src_alpha"
+},
+"vertex": "photon:scanshader",
+"fragment": "photon:scanshader",
+"attributes": ["Position", "Color", "UV0", "UV1"],
+"samplers": [
+{ "name": "Sampler2" }
+],
+"uniforms": [
+{ "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1] },
+{ "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1] },
+{ "name": "ColorModulator","type": "float", "count": 4, "values": [1,1,1,1] },
+{ "name": "FogStart", "type": "float", "count": 1, "values": [0] },
+{ "name": "FogEnd", "type": "float", "count": 1, "values": [1] },
+{ "name": "FogColor", "type": "float", "count": 4, "values": [0,0,0,0] },
+{ "name": "FogShape", "type": "int", "count": 1, "values": [0] },
+{ "name": "GameTime", "type": "float", "count": 1, "values": [0] },
+{ "name": "ShadowColor",  "type": "float", "count": 3, "values": [0.0, 0.0, 0.0] },
+{ "name": "RimColor",     "type": "float", "count": 3, "values": [1.0, 1.0, 1.0] },
+{ "name": "DarkIntensity","type": "float", "count": 1, "values": [0.9] },
+{ "name": "MaskStart",    "type": "float", "count": 1, "values": [0.05] },
+{ "name": "MaskEnd",      "type": "float", "count": 1, "values": [0.85] },
+{ "name": "Sharpness",    "type": "float", "count": 1, "values": [1.5] },
+{ "name": "RimStart",     "type": "float", "count": 1, "values": [0.30] },
+{ "name": "RimWidth",     "type": "float", "count": 1, "values": [0.15] },
+{ "name": "RimPower",     "type": "float", "count": 1, "values": [1.8] },
+{ "name": "RimStrength",  "type": "float", "count": 1, "values": [1.2] },
+{ "name": "DitherAmount", "type": "float", "count": 1, "values": [0.05] }
+]
+}

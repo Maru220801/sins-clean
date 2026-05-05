@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "sins:dmv_5_s_1armor_helmet",
+    "sins:dmv_4_s_1_armor_helmet",
+    "sins:dmv_3_s_1armor_helmet",
+    "sins:dmv_2_s_1armor_helmet",
+    "sins:dmv_1_s_1_armor_helmet",
+    "sins:dm_armor_helmet",
+    "sins:giant_metal_helmet"
+  ]
+}

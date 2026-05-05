@@ -1,0 +1,13 @@
+{
+  "_fv": 79,
+  "_type": "humanoidmodel",
+  "definition": {
+    "modelName": "ModelDemonAssaault",
+    "helmetModelPart": "bipedHead",
+    "bodyModelPart": "bipedBody",
+    "armsModelPartL": "bipedLeftArm",
+    "armsModelPartR": "bipedRightArm",
+    "leggingsModelPartL": "bipedLeftLeg",
+    "leggingsModelPartR": "bipedRightLeg"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_fv": 79,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "demonmark1",
+    "icon": "check_sun_hit",
+    "color": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "onAddedSound": {
+      "value": ""
+    },
+    "isInstant": false,
+    "mobEffectCategory": "BENEFICIAL",
+    "renderStatusInInventory": false,
+    "renderStatusInHUD": false,
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onActiveTick": {
+      "name": "DemonMark1KazhdyiTikVoVriemiaEffiekta"
+    },
+    "onExpired": {
+      "name": "DemonMark1PriIstiechieniiEffiekta"
+    }
+  }
+}

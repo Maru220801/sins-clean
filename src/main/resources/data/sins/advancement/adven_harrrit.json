@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "sins:deleted_mod_element_helmet"
+    },
+    "title": {
+      "translate": "advancements.adven_harrrit.title"
+    },
+    "description": {
+      "translate": "advancements.adven_harrrit.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "adven_harrrit_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "sins:sins_start"
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "sins:custom/gillarapier",
+  "textures": {
+    "0": "sins:block/gilla1",
+    "particle": "sins:item/gilla1"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "sins:custom/galanstaff",
+  "textures": {
+    "1": "sins:block/galan",
+    "particle": "sins:item/galan"
+  }
+}

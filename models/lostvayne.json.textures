@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "lost",
+        "missing": "lost"
+      },
+      "name": "default"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "Z",
+    "keyBindingName": "Mode Skill 1",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "ModesSK1PriNazhatiiKlavishi"
+    }
+  }
+}

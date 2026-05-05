@@ -1,0 +1,28 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:HarritArrowItem"
+    },
+    "showParticles": true,
+    "actionSound": {
+      "value": ""
+    },
+    "igniteFire": false,
+    "disableGravity": false,
+    "power": 2.0,
+    "damage": 5.0,
+    "knockback": 5,
+    "entityModel": "Default",
+    "customModelTexture": "harrit.png",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsEntity": {
+      "name": "HarritArrowKoghdaSnariadPopadaietVSushchnost"
+    },
+    "onFlyingTick": {
+      "name": "HarritArrowKazhdyiTikPriPoliotieSnariada"
+    }
+  }
+}

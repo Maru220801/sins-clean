@@ -1,0 +1,27 @@
+{
+  "_fv": 79,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Giant Ef",
+    "icon": "giant_metal_ef",
+    "color": {
+      "value": -10066432,
+      "falpha": 0.0
+    },
+    "isInstant": false,
+    "mobEffectCategory": "NEUTRAL",
+    "renderStatusInInventory": false,
+    "renderStatusInHUD": false,
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onStarted": {
+      "name": "GiantEfPriNalozhieniiEffiekta"
+    },
+    "onActiveTick": {
+      "name": "GiantMetalEfPriNalozhieniiEffiekta"
+    },
+    "onExpired": {
+      "name": "GiantMetalEfPriIstiechieniiEffiekta"
+    }
+  }
+}

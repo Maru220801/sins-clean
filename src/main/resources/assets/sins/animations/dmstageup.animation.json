@@ -1,0 +1,31 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"0": {
+			"animation_length": 4,
+			"bones": {
+				"hexadecagon": {
+					"position": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"2.0": {
+							"vector": [0, 810, 0]
+						}
+					},
+					"scale": {
+						"0.0": {
+							"vector": [1, 1, 1]
+						},
+						"2.0": {
+							"vector": [1, 162.6, 1]
+						},
+						"4.0": {
+							"vector": [6.9, 162.6, 7.1]
+						}
+					}
+				}
+			}
+		}
+	}
+}

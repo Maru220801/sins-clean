@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "sins:deleted_mod_element_helmet"
+    },
+    "title": {
+      "translate": "advancements.kureshus_relic.title"
+    },
+    "description": {
+      "translate": "advancements.kureshus_relic.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kureshus_relic_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "sins:sins_start"
+}

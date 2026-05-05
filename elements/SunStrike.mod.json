@@ -1,0 +1,31 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "Blocks.AIR"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": ""
+    },
+    "igniteFire": false,
+    "disableGravity": false,
+    "power": 1.0,
+    "damage": 5.0,
+    "knockback": 5,
+    "entityModel": "ModelSunRitta15",
+    "customModelTexture": "dsbuffer.bmp.png",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": {
+      "name": "SunStrikeKoghdaSnariadPopadaietVIghroka"
+    },
+    "onHitsEntity": {
+      "name": "SunStrikePriStolknovieniiIghrokaSSushchnostiu"
+    },
+    "onFlyingTick": {
+      "name": "SunStrikePriObnovlieniiTikaSushchnosti"
+    }
+  }
+}

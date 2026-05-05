@@ -1,0 +1,54 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Academic Free License v3.0"
+
+[[mods]]
+modId="sins"
+version="1.0.0"
+displayName="7sins"
+displayURL="https://maru.ru"
+credits="The Seven Deadly Sins"
+authors="Maru"
+
+# Start of user code block mod configuration
+[[mixins]]
+config = "sins.custom.mixins.json"
+# End of user code block mod configuration
+
+[[dependencies.sins]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.216,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.sins]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+
+
+[[dependencies.sins]]
+modId="photon"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.sins]]
+modId="pehkui"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.sins]]
+modId="geckolib"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

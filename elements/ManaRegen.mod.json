@@ -1,0 +1,15 @@
+{
+  "_fv": 79,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "C",
+    "keyBindingName": "Mana Regen",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "Rmana"
+    },
+    "onKeyReleased": {
+      "name": "ManaRegenPriOtpuskaniiKlavishi"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "vertex": "photon:burn_sphere",
+  "fragment": "photon:burn_sphere",
+  "attributes": ["Position", "Color"],
+  "samplers": [],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1] },
+    { "name": "BaseColor", "type": "float", "count": 3, "values": [0.0, 0.0, 0.0] },
+    { "name": "GlowColor", "type": "float", "count": 3, "values": [1.0, 0.1, 1.0] },
+    { "name": "GlowIntensity", "type": "float", "count": 1, "values": [3.0] },
+    { "name": "EdgeWidth", "type": "float", "count": 1, "values": [0.05] },
+    { "name": "AlphaPow", "type": "float", "count": 1, "values": [1.2] },
+    { "name": "Invert", "type": "float", "count": 1, "values": [0.0] },
+    { "name": "NoiseScale", "type": "float", "count": 1, "values": [3.5] },
+    { "name": "NoiseAmount", "type": "float", "count": 1, "values": [0.45] },
+    { "name": "NoiseContrast", "type": "float", "count": 1, "values": [1.2] },
+    { "name": "NoiseScroll", "type": "float", "count": 3, "values": [0.25, 0.0, 0.12] },
+    { "name": "GameTime", "type": "float", "count": 1, "values": [0.0] },
+    { "name": "AutoScroll", "type": "float", "count": 1, "values": [0.0] }
+  ],
+  "blend": {
+    "func": "add",
+    "srcrgb": "srcalpha",
+    "dstrgb": "one_minus_src_alpha",
+    "srcalpha": "one",
+    "dstalpha": "one_minus_src_alpha"
+  }
+}

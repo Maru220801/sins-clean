@@ -1,0 +1,41 @@
+{
+"blend": { "func": "add", "srcrgb": "one", "dstrgb": "zero" },
+"vertex": "photon:flameshader",
+"fragment": "photon:flameshader",
+"samplers": [
+{ "name": "SamplerCurve" },
+{ "name": "SamplerGradient" }
+],
+"attributes": [ "Position", "UV0" ],
+"uniforms": [
+{ "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1] },
+{ "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1] },
+{ "name": "GameTime",         "type": "float", "count": 1, "values": [ 0.0 ] },
+
+{ "name": "Color1",       "type": "float", "count": 3, "values": [ 0.08, 0.00, 0.00 ] },
+{ "name": "Color2",       "type": "float", "count": 3, "values": [ 1.00, 0.45, 0.05 ] },
+{ "name": "Color3",       "type": "float", "count": 3, "values": [ 1.00, 0.60, 0.10 ] },
+{ "name": "Color4",       "type": "float", "count": 3, "values": [ 0.90, 0.08, 0.05 ] },
+
+{ "name": "Bloom1",       "type": "float", "count": 1, "values": [ 1.0 ] },
+{ "name": "Bloom2",       "type": "float", "count": 1, "values": [ 3.6 ] },
+{ "name": "Bloom3",       "type": "float", "count": 1, "values": [ 2.3 ] },
+{ "name": "Bloom4",       "type": "float", "count": 1, "values": [ 1.3 ] },
+
+{ "name": "NoiseScale",   "type": "float", "count": 1, "values": [ 7.0 ] },
+{ "name": "NoiseSpeed",   "type": "float", "count": 1, "values": [ 300.0 ] },
+{ "name": "DistortionStrength", "type": "float", "count": 1, "values": [ 10.0 ] },
+{ "name": "DistortionSpeed",    "type": "float", "count": 1, "values": [ 17.0 ] },
+
+{ "name": "UseCurve",     "type": "float", "count": 1, "values": [ 0.0 ] },
+{ "name": "UseGradient",  "type": "float", "count": 1, "values": [ 0.0 ] },
+{ "name": "MoveAngle",   "type": "float", "count": 1, "values": [ 0.0 ] },
+{ "name": "MoveSpeed",   "type": "float", "count": 1, "values": [ 0.3 ] },
+{ "name": "MoveOrigin",  "type": "float", "count": 2, "values": [ 0.5, 0.5 ] },
+{ "name": "UseSweep",    "type": "float", "count": 1, "values": [ 0.0 ] },
+{ "name": "SweepWidth",  "type": "float", "count": 1, "values": [ 0.2 ] },
+
+{ "name": "UseTarget",   "type": "float", "count": 1, "values": [ 0.0 ] },
+{ "name": "MoveTarget",  "type": "float", "count": 2, "values": [ 0.8, 0.2 ] }
+]
+}

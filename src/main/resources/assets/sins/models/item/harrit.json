@@ -1,0 +1,7 @@
+{
+  "parent": "sins:custom/harrit",
+  "textures": {
+    "1": "sins:block/harrit",
+    "particle": "sins:item/harrit"
+  }
+}

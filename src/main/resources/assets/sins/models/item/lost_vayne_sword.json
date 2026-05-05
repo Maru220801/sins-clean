@@ -1,0 +1,8 @@
+{
+  "parent": "sins:custom/lostvayne",
+  "textures": {
+    "0": "sins:block/lost",
+    "missing": "sins:block/lost",
+    "particle": "sins:item/lost"
+  }
+}

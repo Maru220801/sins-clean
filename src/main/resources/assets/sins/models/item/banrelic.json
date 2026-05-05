@@ -1,0 +1,105 @@
+{
+  "gui_light": "front",
+  "parent": "builtin/entity",
+  "textures": {
+    "layer0": "sins:item/bantex"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        90,
+        1.21,
+        0
+      ],
+      "translation": [
+        -2.5,
+        -4.25,
+        9.5
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        90,
+        1.21,
+        0
+      ],
+      "translation": [
+        3,
+        -4.25,
+        9.5
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        90,
+        1.21,
+        0
+      ],
+      "translation": [
+        -1.75,
+        -2.25,
+        -1.75
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        90,
+        1.21,
+        0
+      ],
+      "translation": [
+        -1.75,
+        -2.25,
+        -1.75
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -95,
+        89,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -90,
+        51.25,
+        90
+      ],
+      "translation": [
+        -2.5,
+        3.25,
+        3
+      ],
+      "scale": [
+        0.38,
+        0.38,
+        0.38
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -90,
+        51.25,
+        90
+      ],
+      "translation": [
+        -6.5,
+        6.75,
+        3
+      ]
+    },
+    "on_shelf": {
+      "rotation": [
+        -90,
+        -28,
+        0
+      ],
+      "translation": [
+        -1,
+        0,
+        -9.5
+      ]
+    }
+  }
+}

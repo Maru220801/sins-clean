@@ -1,0 +1,82 @@
+{
+  "stageup": {
+    "sounds": [
+      {
+        "name": "sins:stageup",
+        "stream": false
+      }
+    ]
+  },
+  "sunforfinalform": {
+    "sounds": [
+      {
+        "name": "sins:vidieo-biez-nazvaniia----sdielano-v-clipchamp-_11_",
+        "stream": false
+      }
+    ]
+  },
+  "ds5flame": {
+    "sounds": [
+      {
+        "name": "sins:ds5flame",
+        "stream": false
+      }
+    ]
+  },
+  "ds5throw1": {
+    "sounds": [
+      {
+        "name": "sins:throwds51",
+        "stream": false
+      }
+    ]
+  },
+  "serpshift1": {
+    "sounds": [
+      {
+        "name": "sins:serpbarrage1",
+        "stream": false
+      }
+    ]
+  },
+  "ds1start": {
+    "sounds": [
+      {
+        "name": "sins:ds1start",
+        "stream": false
+      }
+    ]
+  },
+  "ds1fly": {
+    "sounds": [
+      {
+        "name": "sins:ds1fly",
+        "stream": false
+      }
+    ]
+  },
+  "dash": {
+    "sounds": [
+      {
+        "name": "sins:dash2",
+        "stream": false
+      }
+    ]
+  },
+  "ds2": {
+    "sounds": [
+      {
+        "name": "sins:ds2",
+        "stream": false
+      }
+    ]
+  },
+  "ds": {
+    "sounds": [
+      {
+        "name": "sins:ds3",
+        "stream": false
+      }
+    ]
+  }
+}

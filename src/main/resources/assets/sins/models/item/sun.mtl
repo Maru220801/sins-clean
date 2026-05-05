@@ -1,0 +1,9 @@
+newmtl m_c5db2b79-15a8-2cee-3a7f-e6cb10baac0d
+illum 1
+Ns 0.0
+Ni 1.45
+d 1.0
+Ka 1.0 1.0 1.0
+Ks 0.0 0.0 0.0
+map_Kd sins:block/2024-03-30
+Ke 0.0 0.0 0.0

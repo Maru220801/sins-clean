@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "sins:deleted_mod_element_helmet"
+    },
+    "title": {
+      "translate": "advancements.gideon_relic.title"
+    },
+    "description": {
+      "translate": "advancements.gideon_relic.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "gideon_relic_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "sins:sins_start"
+}

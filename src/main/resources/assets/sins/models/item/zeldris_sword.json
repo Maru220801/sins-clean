@@ -1,0 +1,7 @@
+{
+  "parent": "sins:custom/zeldrissword",
+  "textures": {
+    "0": "sins:block/zeldrissword",
+    "particle": "sins:item/zeldrissword"
+  }
+}

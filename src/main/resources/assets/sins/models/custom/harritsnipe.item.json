@@ -1,0 +1,77 @@
+{
+  "credit": "Made with Blockbench",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        -7.5,
+        -6.5,
+        7
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "translation": [
+        -4.75,
+        -6.5,
+        6.25
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -156.03,
+        59.34,
+        -166.41
+      ],
+      "translation": [
+        -5,
+        -1.75,
+        2.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -156.27,
+        -75.18,
+        -174.71
+      ],
+      "translation": [
+        -1.75,
+        -1,
+        -0.5
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        42
+      ],
+      "translation": [
+        0,
+        -4.5,
+        -2.25
+      ],
+      "scale": [
+        1,
+        1,
+        0.16
+      ]
+    }
+  }
+}

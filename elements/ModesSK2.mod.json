@@ -1,0 +1,9 @@
+{
+  "_fv": 79,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "X",
+    "keyBindingName": "Mode Skill 2",
+    "keyBindingCategoryKey": "misc"
+  }
+}

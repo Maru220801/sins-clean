@@ -1,0 +1,7 @@
+
+{
+  "parent": "sins:displaysettings/dmstageup.item",
+  "textures": {
+    "particle": "sins:block/dm"
+  }
+}

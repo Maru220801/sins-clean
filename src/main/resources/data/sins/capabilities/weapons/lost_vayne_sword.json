@@ -1,0 +1,8 @@
+{
+  "type": "sins:lost_vayne_sword",
+  "attributes": {
+    "one_hand": {
+      "speed_bonus": 0.1
+    }
+  }
+}

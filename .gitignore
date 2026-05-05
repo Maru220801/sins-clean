@@ -1,0 +1,8 @@
+﻿build/
+.gradle/
+.eclipse/
+.mcreator/
+run/
+libs/
+*.log
+.DS_Store

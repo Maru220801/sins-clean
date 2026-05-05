@@ -1,0 +1,381 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": false,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_inv_health",
+          "text": {
+            "fixedValue": "",
+            "name": "INVHealth"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 359,
+          "y": 110,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_ind_speed",
+          "text": {
+            "fixedValue": "",
+            "name": "INDSpeed"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 359,
+          "y": 154,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_ind_resistence",
+          "text": {
+            "fixedValue": "",
+            "name": "INDResistence"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 359,
+          "y": 121,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_min_mana",
+          "text": {
+            "fixedValue": "",
+            "name": "Maxmana"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 359,
+          "y": 166,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_ind_speed_attack",
+          "text": {
+            "fixedValue": "",
+            "name": "INDSpeedAttack"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 359,
+          "y": 143,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_plus3",
+          "image": "playerbutton7.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Strength"
+          },
+          "x": 87,
+          "y": 160,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_plus31",
+          "image": "playerbutton7.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Dexterity"
+          },
+          "x": 87,
+          "y": 180,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_133ae50ba0a55e90e5f95654434210ac",
+          "image": "playerbutton7.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Vitality"
+          },
+          "x": 87,
+          "y": 138,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_plus35",
+          "image": "playerbutton7.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Statmaxmana"
+          },
+          "x": 155,
+          "y": 170,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_ind_magic_power",
+          "text": {
+            "fixedValue": "",
+            "name": "INDMagicPower"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 359,
+          "y": 180,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_ind_strength",
+          "text": {
+            "fixedValue": "",
+            "name": "IndStrength"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 359,
+          "y": 132,
+          "locked": false
+        }
+      },
+      {
+        "type": "entitymodel",
+        "data": {
+          "entityModel": {
+            "name": "Test"
+          },
+          "scale": 45,
+          "rotationX": 0,
+          "followMouseMovement": true,
+          "x": 38,
+          "y": 104,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "intstat3.png",
+          "use1Xscale": true,
+          "x": -63,
+          "y": -94,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_human",
+          "text": {
+            "fixedValue": "Human"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "HumanShow"
+          },
+          "x": 353,
+          "y": 35,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_demon",
+          "text": {
+            "fixedValue": "Demon"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "DemonShow"
+          },
+          "x": 353,
+          "y": 35,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_godless",
+          "text": {
+            "fixedValue": "Godless"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "GodlessShow"
+          },
+          "x": 353,
+          "y": 35,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_fairy",
+          "text": {
+            "fixedValue": "Fairy"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "FairyShow"
+          },
+          "x": 353,
+          "y": 35,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_giant",
+          "text": {
+            "fixedValue": "Giant"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "GiantShow"
+          },
+          "x": 353,
+          "y": 35,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_in_dstat",
+          "text": {
+            "fixedValue": "",
+            "name": "INDstat"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 120,
+          "y": 116,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_playerbutton7",
+          "image": "playerbutton7.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "UpIntelegent"
+          },
+          "x": 87,
+          "y": 200,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_ind_manaregeneration",
+          "text": {
+            "fixedValue": "",
+            "name": "INDManaregeneration"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 359,
+          "y": 195,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_ind_meditation",
+          "text": {
+            "fixedValue": "",
+            "name": "INDMeditation"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 155,
+          "y": 141,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

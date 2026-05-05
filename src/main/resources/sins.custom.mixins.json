@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "net.mcreator.sins.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "sins.refmap.json",
+  "client": [
+    "PlayerRendererMixin",
+    "PlayerModelMixin",
+    "ParticleDebugMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "priority": 9999
+}

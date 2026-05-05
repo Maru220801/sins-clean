@@ -1,0 +1,96 @@
+{
+  "_fv": 79,
+  "_type": "armor",
+  "definition": {
+    "enableHelmet": true,
+    "textureHelmet": "giantmetal",
+    "enableBody": true,
+    "textureBody": "giantmetal",
+    "enableLeggings": true,
+    "textureLeggings": "giantmetal",
+    "enableBoots": false,
+    "textureBoots": "",
+    "creativeTabs": [],
+    "armorTextureFile": "demonmark1",
+    "helmetName": "Giant Metal",
+    "bodyName": "Giant Metal",
+    "leggingsName": "Giant Metal",
+    "bootsName": "Ботинки Giant Metal",
+    "helmetSpecialInformation": {
+      "fixedValue": []
+    },
+    "bodySpecialInformation": {
+      "fixedValue": []
+    },
+    "leggingsSpecialInformation": {
+      "fixedValue": []
+    },
+    "bootsSpecialInformation": {
+      "fixedValue": []
+    },
+    "helmetModelName": "ModelGiantMetal",
+    "helmetModelPart": "head",
+    "helmetModelTexture": "giantmetal.png",
+    "bodyModelName": "ModelGiantMetal2",
+    "bodyModelPart": "body",
+    "armsModelPartL": "leftArm",
+    "armsModelPartR": "rightArm",
+    "bodyModelTexture": "giantmetal.png",
+    "leggingsModelName": "ModelGiantMetal1",
+    "leggingsModelPartL": "leftLeg",
+    "leggingsModelPartR": "leftLeg",
+    "leggingsModelTexture": "giantmetal.png",
+    "bootsModelName": "Default",
+    "bootsModelPartL": "Boots L",
+    "bootsModelPartR": "Boots R",
+    "bootsModelTexture": "From armor",
+    "helmetItemRenderType": 0,
+    "helmetItemCustomModelName": "Normal",
+    "bodyItemRenderType": 0,
+    "bodyItemCustomModelName": "Normal",
+    "leggingsItemRenderType": 0,
+    "leggingsItemCustomModelName": "Normal",
+    "bootsItemRenderType": 0,
+    "bootsItemCustomModelName": "Normal",
+    "helmetImmuneToFire": false,
+    "bodyImmuneToFire": false,
+    "leggingsImmuneToFire": false,
+    "bootsImmuneToFire": false,
+    "helmetGlowCondition": {
+      "fixedValue": false
+    },
+    "bodyGlowCondition": {
+      "fixedValue": false
+    },
+    "leggingsGlowCondition": {
+      "fixedValue": false
+    },
+    "bootsGlowCondition": {
+      "fixedValue": false
+    },
+    "helmetPiglinNeutral": {
+      "fixedValue": false
+    },
+    "bodyPiglinNeutral": {
+      "fixedValue": false
+    },
+    "leggingsPiglinNeutral": {
+      "fixedValue": false
+    },
+    "bootsPiglinNeutral": {
+      "fixedValue": false
+    },
+    "maxDamage": 30,
+    "damageValueHelmet": 2,
+    "damageValueBody": 6,
+    "damageValueLeggings": 5,
+    "damageValueBoots": 2,
+    "enchantability": 9,
+    "toughness": 1.0,
+    "knockbackResistance": 0.0,
+    "equipSound": {
+      "value": ""
+    },
+    "repairItems": []
+  }
+}

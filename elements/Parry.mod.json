@@ -1,0 +1,15 @@
+{
+  "_fv": 79,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "V",
+    "keyBindingName": "Parry",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "ParryPriNazhatiiKlavishi"
+    },
+    "onKeyReleased": {
+      "name": "ParryPriOtpuskaniiKlavishi"
+    }
+  }
+}

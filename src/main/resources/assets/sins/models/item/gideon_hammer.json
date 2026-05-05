@@ -1,0 +1,7 @@
+{
+  "parent": "sins:custom/diana_hammer",
+  "textures": {
+    "2": "sins:block/diana",
+    "particle": "sins:item/diana"
+  }
+}

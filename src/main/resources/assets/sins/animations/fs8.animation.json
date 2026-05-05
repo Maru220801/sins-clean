@@ -1,0 +1,20 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"Stay": {
+			"animation_length": 6.5417,
+			"bones": {
+				"bone10": {
+					"scale": {
+						"0.0": {
+							"vector": [2, 2, 2]
+						},
+						"6.5417": {
+							"vector": [2, 2, 2]
+						}
+					}
+				}
+			}
+		}
+	}
+}

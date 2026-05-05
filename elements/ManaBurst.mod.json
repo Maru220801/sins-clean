@@ -1,0 +1,15 @@
+{
+  "_fv": 79,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "V",
+    "keyBindingName": "Mana Burst",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "ManaBurstPriNazhatiiKlavishi"
+    },
+    "onKeyReleased": {
+      "name": "ManaBurstPriOtpuskaniiKlavishi"
+    }
+  }
+}

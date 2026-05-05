@@ -1,0 +1,38 @@
+{
+"vertex": "photon:shadeerupdown",
+"fragment": "photon:shadeerupdown",
+"attributes": ["Position"],
+"blend": {
+"func": "add",
+"srcrgb": "one",
+"dstrgb": "one",
+"srcalpha": "one",
+"dstalpha": "one"
+},
+"samplers": [],
+"uniforms": [
+{ "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1] },
+{ "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1] },
+{ "name": "GameTime",      "type": "float", "count": 1, "values": [0.0] },
+{ "name": "Progress",      "type": "float", "count": 1, "values": [0.0] },
+{ "name": "UseAuto",       "type": "float", "count": 1, "values": [1.0] },
+{ "name": "AutoSpeed",     "type": "float", "count": 1, "values": [0.6] },
+
+{ "name": "BoundsRadius",  "type": "float", "count": 1, "values": [1.0] },
+{ "name": "ExpandMax",     "type": "float", "count": 1, "values": [0.8] },
+{ "name": "RippleAmp",     "type": "float", "count": 1, "values": [0.08] },
+
+{ "name": "ColorCore",     "type": "float", "count": 3, "values": [1.0, 0.95, 0.7] },
+{ "name": "ColorFire",     "type": "float", "count": 3, "values": [1.0, 0.45, 0.1] },
+{ "name": "ColorSmoke",    "type": "float", "count": 3, "values": [0.25, 0.22, 0.2] },
+
+{ "name": "FrontMax",      "type": "float", "count": 1, "values": [1.6] },
+{ "name": "RingWidth",     "type": "float", "count": 1, "values": [0.10] },
+{ "name": "RingSharp",     "type": "float", "count": 1, "values": [2.0] },
+
+{ "name": "FireNoiseScale","type": "float", "count": 1, "values": [3.0] },
+{ "name": "FireNoiseAmp",  "type": "float", "count": 1, "values": [0.9] },
+{ "name": "SmokeAmp",      "type": "float", "count": 1, "values": [0.6] },
+{ "name": "FadeOut",       "type": "float", "count": 1, "values": [0.0] }
+]
+}

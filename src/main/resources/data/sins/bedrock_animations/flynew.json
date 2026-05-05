@@ -1,0 +1,105 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+
+    "none": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {}
+    },
+
+    "fly": {
+      "loop": true,
+      "animation_length": 1.6,
+      "bones": {
+
+        "body": {
+          "rotation": [
+            "10 + math.sin(query.anim_time * 2) * 1.5",
+            "0",
+            "math.clamp(query.yaw_speed * -3, -12, 12)"
+          ]
+        },
+
+        "head": {
+          "rotation": [0, 0, 0]
+        },
+
+        "right_arm": {
+          "rotation": [
+            "5 + math.sin(query.anim_time * 2) * 2",
+            "0",
+            "8 + math.clamp(query.yaw_speed * -3, -10, 10)"
+          ]
+        },
+
+        "left_arm": {
+          "rotation": [
+            "5 + math.sin(query.anim_time * 2) * 2",
+            "0",
+            "-8 + math.clamp(query.yaw_speed * -3, -10, 10)"
+          ]
+        },
+
+        "right_leg": {
+          "rotation": [15, 0, 10]
+        },
+
+        "left_leg": {
+          "rotation": [15, 0, -10]
+        }
+      }
+    },
+
+    "flywings": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+
+        "body": {
+          "rotation": [
+            "77.5 + math.clamp(query.vertical_speed * -18, -20, 20)",
+            "0",
+            "math.clamp(query.yaw_speed * -8, -35, 35)"
+          ]
+        },
+
+        "head": {
+          "rotation": [-62.5, 0, 0]
+        },
+
+        "right_arm": {
+          "rotation": [
+            "25 + math.clamp(query.vertical_speed * -8, -10, 10)",
+            "0",
+            "30 + math.clamp(query.yaw_speed * -6, -25, 25)"
+          ]
+        },
+
+        "left_arm": {
+          "rotation": [
+            "25 + math.clamp(query.vertical_speed * -8, -10, 10)",
+            "0",
+            "-30 + math.clamp(query.yaw_speed * -6, -25, 25)"
+          ]
+        },
+
+        "right_leg": {
+          "rotation": [
+            "20 + math.clamp(query.speed * 5, 0, 8)",
+            "0",
+            "15"
+          ]
+        },
+
+        "left_leg": {
+          "rotation": [
+            "20 + math.clamp(query.speed * 5, 0, 8)",
+            "0",
+            "-15"
+          ]
+        }
+      }
+    }
+  }
+}

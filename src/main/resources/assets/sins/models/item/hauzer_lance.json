@@ -1,0 +1,7 @@
+{
+  "parent": "sins:custom/hauzersword",
+  "textures": {
+    "2": "sins:block/t1",
+    "particle": "sins:item/t1"
+  }
+}

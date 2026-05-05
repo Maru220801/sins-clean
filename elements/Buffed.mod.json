@@ -1,0 +1,15 @@
+{
+  "_fv": 79,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "C",
+    "keyBindingName": "BuffedMove",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "BuffedPriNazhatiiKlavishi"
+    },
+    "onKeyReleased": {
+      "name": "BuffedPriOtpuskaniiKlavishi"
+    }
+  }
+}

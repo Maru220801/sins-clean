@@ -1,0 +1,27 @@
+{
+  "_fv": 79,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Dvijenie",
+    "icon": "ef_ritta_barrage_damage",
+    "color": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "isInstant": false,
+    "mobEffectCategory": "NEUTRAL",
+    "renderStatusInInventory": false,
+    "renderStatusInHUD": false,
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onStarted": {
+      "name": "DvijeniePriNalozhieniiEffiekta"
+    },
+    "onActiveTick": {
+      "name": "DvijenieKazhdyiTikVoVriemiaEffiekta"
+    },
+    "onExpired": {
+      "name": "DvijeniePriIstiechieniiEffiekta"
+    }
+  }
+}

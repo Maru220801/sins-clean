@@ -1,0 +1,7 @@
+{
+  "parent": "sins:custom/ritta",
+  "textures": {
+    "1": "sins:block/rittatex",
+    "particle": "sins:item/rittatex"
+  }
+}
